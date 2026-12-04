@@ -1,16 +1,30 @@
-# React + Vite
+# SmartFinance
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Вебзастосунок для контролю особистого бюджету та формування корисних фінансових звичок.
 
-Currently, two official plugins are available:
+## Стек технологій
+- **Фреймворк:** React + Vite
+- **Стилізація:** CSS Modules
+- **Лінтери:** ESLint, Stylelint
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Product Requirements Document (PRD)
 
-## React Compiler
+### Мета та цільова аудиторія
+- **Мета:** допомогти користувачу бачити реальну картину доходів і витрат та перетворювати щоденні корисні звички на конкретні фінансові заощадження.
+- **Цільова аудиторія:** молоді люди, які хочуть контролювати базові витрати й відкладати гроші без складних таблиць.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Основний функціонал (MVP)
+1. **Дашборд балансу та витрат:**
+   - відображення загального балансу, суми доходів, витрат і накопичень за поточний місяць;
+   - візуальний розподіл витрат за основними категоріями (їжа, транспорт, навчання, розваги, інше).
+2. **Журнал транзакцій:**
+   - додавання та видалення операцій (тип: дохід/витрата, сума, категорія, дата, короткий опис);
+   - фільтрація списку транзакцій за типом і категорією.
+3. **Трекер фінансових звичок:**
+   - створення звичок із фіксованою сумою економії;
+   - щоденна відмітка виконання, підрахунок серії днів поспіль (streak) та автоматичне додавання зекономленої суми до прогресу фінансової цілі.
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Поза межами MVP (Out of Scope)
+- Банківські інтеграції (API Monobank/Приват24) та автоматичний імпорт виписок.
+- Серверна база даних і мультиакаунтність (у межах MVP дані зберігаються локально у браузері).
+- Мультивалютність та конвертація курсів.
