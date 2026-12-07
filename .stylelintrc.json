@@ -1,0 +1,13 @@
+{
+
+  "extends": ["stylelint-config-standard"],
+
+  "ignoreFiles": ["src/App.css", "src/index.css"],
+
+  "rules": {
+
+    "selector-class-pattern": null
+
+  }
+
+}
